@@ -1,10 +1,10 @@
 /* 탑툰챗 트래커 데이터 — collect.py 자동 생성.
- * 마지막 갱신 2026-12-01 10:17
+ * 마지막 갱신 2026-12-02 17:07
  * 과거 주간·월별 값은 손으로 넣은 그대로 보존됩니다.
  */
 window.TOPTOON_DATA = {
   "meta": {
-    "collectedAt": "2026-12-01 10:17",
+    "collectedAt": "2026-12-02 17:07",
     "source": "탑툰챗 랭킹 (지역별 상위 50 활동지수 합) — 캡처본에서 수기 이관",
     "nextRun": "매일 07:00",
     "generatedBy": "collect.py v2"
@@ -221,36 +221,36 @@ window.TOPTOON_DATA = {
   ],
   "daily": [
     {
-      "d": "2026-12-01",
+      "d": "2026-12-02",
       "region": "북미·글로벌",
-      "rooms": 15,
+      "rooms": 14,
       "views": 925,
       "spread": 53,
       "top5": 0.3,
       "legacy": 127
     },
     {
-      "d": "2026-12-01",
+      "d": "2026-12-02",
       "region": "일본",
-      "rooms": 538,
+      "rooms": 648,
       "views": 659175,
       "spread": 77,
       "top5": 0.41,
       "legacy": 1680
     },
     {
-      "d": "2026-12-01",
+      "d": "2026-12-02",
       "region": "중화권",
-      "rooms": 91,
+      "rooms": 138,
       "views": 14017,
       "spread": 64,
       "top5": 0.44,
       "legacy": 465
     },
     {
-      "d": "2026-12-01",
+      "d": "2026-12-02",
       "region": "한국",
-      "rooms": 720,
+      "rooms": 578,
       "views": 181494,
       "spread": 90,
       "top5": 0.51,
@@ -562,21 +562,21 @@ window.TOPTOON_DATA = {
     }
   ],
   "rankSnapshot": {
-    "d": "2026-12-01",
+    "d": "2026-12-02",
     "region": "한국",
     "maxCharId": 10000145,
     "items": [
       {
         "rank": 1,
-        "name": "박다영",
-        "id": 70,
-        "type": "character"
+        "name": "내 여친은 쌍둥이입니다",
+        "id": 165,
+        "type": "multi"
       },
       {
         "rank": 2,
-        "name": "음란노트에 적는대로",
-        "id": 148,
-        "type": "multi"
+        "name": "박다영",
+        "id": 70,
+        "type": "character"
       },
       {
         "rank": 3,
@@ -586,122 +586,122 @@ window.TOPTOON_DATA = {
       },
       {
         "rank": 4,
+        "name": "음란노트에 적는대로",
+        "id": 148,
+        "type": "multi"
+      },
+      {
+        "rank": 5,
         "name": "고수연",
         "id": 10000145,
         "type": "character"
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "엄자영",
         "id": 139,
         "type": "character"
       },
       {
-        "rank": 6,
-        "name": "음담패설",
-        "id": 142,
-        "type": "multi"
-      },
-      {
         "rank": 7,
-        "name": "코드네임 '미슬토우'",
-        "id": 10000134,
-        "type": "character"
-      },
-      {
-        "rank": 8,
-        "name": "한유라",
-        "id": 314,
-        "type": "character"
-      },
-      {
-        "rank": 9,
-        "name": "장선영",
-        "id": 100,
-        "type": "character"
-      },
-      {
-        "rank": 10,
         "name": "아이돌 매니저의 일지",
         "id": 131,
         "type": "multi"
       },
       {
-        "rank": 11,
-        "name": "최아영",
-        "id": 508,
-        "type": "character"
-      },
-      {
-        "rank": 12,
-        "name": "차수민",
-        "id": 97,
-        "type": "character"
-      },
-      {
-        "rank": 13,
-        "name": "내 여자친구는 이미 조교완료 되었다",
-        "id": 151,
-        "type": "multi"
-      },
-      {
-        "rank": 14,
-        "name": "한정숙",
-        "id": 10000017,
-        "type": "character"
-      },
-      {
-        "rank": 15,
-        "name": "신아영",
-        "id": 1,
-        "type": "character"
-      },
-      {
-        "rank": 16,
-        "name": "민서",
-        "id": 10000131,
-        "type": "character"
-      },
-      {
-        "rank": 17,
-        "name": "강미애",
-        "id": 10000116,
-        "type": "character"
-      },
-      {
-        "rank": 18,
+        "rank": 8,
         "name": "한나리",
         "id": 61,
         "type": "character"
       },
       {
-        "rank": 19,
-        "name": "여사친은 SOLO",
-        "id": 122,
+        "rank": 9,
+        "name": "음담패설",
+        "id": 142,
         "type": "multi"
       },
       {
-        "rank": 20,
+        "rank": 10,
+        "name": "신아영",
+        "id": 1,
+        "type": "character"
+      },
+      {
+        "rank": 11,
+        "name": "장선영",
+        "id": 100,
+        "type": "character"
+      },
+      {
+        "rank": 12,
+        "name": "한설",
+        "id": 10000136,
+        "type": "character"
+      },
+      {
+        "rank": 13,
+        "name": "한정숙",
+        "id": 10000017,
+        "type": "character"
+      },
+      {
+        "rank": 14,
+        "name": "내 여자친구는 이미 조교완료 되었다",
+        "id": 151,
+        "type": "multi"
+      },
+      {
+        "rank": 15,
+        "name": "한유라",
+        "id": 314,
+        "type": "character"
+      },
+      {
+        "rank": 16,
+        "name": "차수민",
+        "id": 97,
+        "type": "character"
+      },
+      {
+        "rank": 17,
         "name": "이다은",
         "id": 10000124,
         "type": "character"
       },
       {
+        "rank": 18,
+        "name": "최아영",
+        "id": 508,
+        "type": "character"
+      },
+      {
+        "rank": 19,
+        "name": "코드네임 '미슬토우'",
+        "id": 10000134,
+        "type": "character"
+      },
+      {
+        "rank": 20,
+        "name": "고유미",
+        "id": 258,
+        "type": "character"
+      },
+      {
         "rank": 21,
-        "name": "11월 11일, 학생회실에서 기다릴게",
-        "id": 143,
-        "type": "multi"
+        "name": "민서",
+        "id": 10000131,
+        "type": "character"
       },
       {
         "rank": 22,
-        "name": "차서린",
-        "id": 10000132,
+        "name": "정은애",
+        "id": 221,
         "type": "character"
       },
       {
         "rank": 23,
-        "name": "윤하린",
-        "id": 377,
+        "name": "박유미",
+        "id": 249,
         "type": "character"
       },
       {
@@ -712,159 +712,159 @@ window.TOPTOON_DATA = {
       },
       {
         "rank": 25,
-        "name": "건물마다 컨셉이 다름",
-        "id": 5,
-        "type": "multi"
+        "name": "이예린",
+        "id": 72,
+        "type": "character"
       },
       {
         "rank": 26,
-        "name": "아줌마는 SOLO",
-        "id": 114,
+        "name": "사돈 처녀들 — 네 자매 납치 사건",
+        "id": 146,
         "type": "multi"
       },
       {
         "rank": 27,
-        "name": "한수진",
-        "id": 93,
+        "name": "은혜",
+        "id": 129,
         "type": "character"
       },
       {
         "rank": 28,
-        "name": "채이지",
-        "id": 10000130,
-        "type": "character"
-      },
-      {
-        "rank": 29,
         "name": "김고은",
         "id": 133,
         "type": "character"
       },
       {
-        "rank": 30,
-        "name": "유정원",
-        "id": 229,
+        "rank": 29,
+        "name": "차세라",
+        "id": 10000094,
         "type": "character"
+      },
+      {
+        "rank": 30,
+        "name": "건물마다 컨셉이 다름",
+        "id": 5,
+        "type": "multi"
       },
       {
         "rank": 31,
-        "name": "신윤주",
-        "id": 10000029,
-        "type": "character"
+        "name": "여사친은 SOLO",
+        "id": 122,
+        "type": "multi"
       },
       {
         "rank": 32,
-        "name": "김은주",
-        "id": 306,
-        "type": "character"
-      },
-      {
-        "rank": 33,
-        "name": "이미예",
-        "id": 226,
-        "type": "character"
-      },
-      {
-        "rank": 34,
-        "name": "박채원",
-        "id": 118,
-        "type": "character"
-      },
-      {
-        "rank": 35,
-        "name": "수애",
-        "id": 504,
-        "type": "character"
-      },
-      {
-        "rank": 36,
-        "name": "정은애",
-        "id": 221,
-        "type": "character"
-      },
-      {
-        "rank": 37,
-        "name": "만질 수 있는 도쿄 처녀귀신",
-        "id": 10000020,
-        "type": "character"
-      },
-      {
-        "rank": 38,
-        "name": "이해진",
-        "id": 10000083,
-        "type": "character"
-      },
-      {
-        "rank": 39,
-        "name": "안지우",
-        "id": 10000015,
-        "type": "character"
-      },
-      {
-        "rank": 40,
-        "name": "백가인",
-        "id": 177,
-        "type": "character"
-      },
-      {
-        "rank": 41,
         "name": "서유진",
         "id": 10000070,
         "type": "character"
       },
       {
-        "rank": 42,
-        "name": "박아영",
-        "id": 10000071,
+        "rank": 33,
+        "name": "차서린",
+        "id": 10000132,
         "type": "character"
       },
       {
+        "rank": 34,
+        "name": "김가을",
+        "id": 71,
+        "type": "character"
+      },
+      {
+        "rank": 35,
+        "name": "강미애",
+        "id": 10000116,
+        "type": "character"
+      },
+      {
+        "rank": 36,
+        "name": "아줌마는 SOLO",
+        "id": 114,
+        "type": "multi"
+      },
+      {
+        "rank": 37,
+        "name": "윤하린",
+        "id": 377,
+        "type": "character"
+      },
+      {
+        "rank": 38,
+        "name": "박채원",
+        "id": 118,
+        "type": "character"
+      },
+      {
+        "rank": 39,
+        "name": "한서현",
+        "id": 265,
+        "type": "character"
+      },
+      {
+        "rank": 40,
+        "name": "김은주",
+        "id": 306,
+        "type": "character"
+      },
+      {
+        "rank": 41,
+        "name": "윤가람",
+        "id": 348,
+        "type": "character"
+      },
+      {
+        "rank": 42,
+        "name": "11월 11일, 학생회실에서 기다릴게",
+        "id": 143,
+        "type": "multi"
+      },
+      {
         "rank": 43,
-        "name": "박소민",
-        "id": 290,
+        "name": "주서윤",
+        "id": 268,
         "type": "character"
       },
       {
         "rank": 44,
-        "name": "조미경",
-        "id": 99,
+        "name": "한가영",
+        "id": 176,
         "type": "character"
       },
       {
         "rank": 45,
-        "name": "정고은",
-        "id": 96,
+        "name": "서나리",
+        "id": 73,
         "type": "character"
       },
       {
         "rank": 46,
-        "name": "정은미",
-        "id": 10000056,
+        "name": "채이지",
+        "id": 10000130,
         "type": "character"
       },
       {
         "rank": 47,
-        "name": "건물주 누나",
-        "id": 107,
-        "type": "multi"
+        "name": "홍단비",
+        "id": 248,
+        "type": "character"
       },
       {
         "rank": 48,
-        "name": "유달리",
-        "id": 89,
+        "name": "백가인",
+        "id": 177,
         "type": "character"
       },
       {
         "rank": 49,
-        "name": "정인하",
-        "id": 10000014,
+        "name": "유정원",
+        "id": 229,
         "type": "character"
       },
       {
         "rank": 50,
-        "name": "은혜",
-        "id": 129,
-        "type": "character"
+        "name": "동아리",
+        "id": 108,
+        "type": "multi"
       }
     ]
   },
@@ -1296,6 +1296,11 @@ window.TOPTOON_DATA = {
     },
     {
       "d": "2026-12-01",
+      "chars": 10000145,
+      "note": "랭킹 페이지 최대 캐릭터 ID 기준 (하한값)"
+    },
+    {
+      "d": "2026-12-02",
       "chars": 10000145,
       "note": "랭킹 페이지 최대 캐릭터 ID 기준 (하한값)"
     }
