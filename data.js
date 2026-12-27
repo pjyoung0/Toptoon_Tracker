@@ -1,10 +1,10 @@
 /* 탑툰챗 트래커 데이터 — collect.py 자동 생성.
- * 마지막 갱신 2026-12-26 01:55
+ * 마지막 갱신 2026-12-27 01:06
  * 과거 주간·월별 값은 손으로 넣은 그대로 보존됩니다.
  */
 window.TOPTOON_DATA = {
   "meta": {
-    "collectedAt": "2026-12-26 01:55",
+    "collectedAt": "2026-12-27 01:06",
     "source": "탑툰챗 랭킹 (지역별 상위 50 활동지수 합) — 캡처본에서 수기 이관",
     "nextRun": "매일 07:00",
     "generatedBy": "collect.py v2"
@@ -221,16 +221,16 @@ window.TOPTOON_DATA = {
   ],
   "daily": [
     {
-      "d": "2026-12-26",
+      "d": "2026-12-27",
       "region": "북미·글로벌",
-      "rooms": 60,
+      "rooms": 30,
       "views": 925,
       "spread": 53,
       "top5": 0.3,
       "legacy": 127
     },
     {
-      "d": "2026-12-26",
+      "d": "2026-12-27",
       "region": "중화권",
       "rooms": 38,
       "views": 14017,
@@ -239,9 +239,9 @@ window.TOPTOON_DATA = {
       "legacy": 465
     },
     {
-      "d": "2026-12-26",
+      "d": "2026-12-27",
       "region": "한국",
-      "rooms": 0,
+      "rooms": 2,
       "views": null,
       "spread": null,
       "top5": null,
@@ -553,44 +553,32 @@ window.TOPTOON_DATA = {
     }
   ],
   "rankSnapshot": {
-    "d": "2026-12-26",
+    "d": "2026-12-27",
     "region": "한국",
-    "maxCharId": 10000251,
+    "maxCharId": 10000255,
     "items": [
       {
         "rank": 1,
-        "name": "오예지",
-        "id": 10000219,
+        "name": "윤보리",
+        "id": 10000206,
         "type": "character"
       },
       {
         "rank": 2,
-        "name": "김소이",
-        "id": 10000223,
-        "type": "character"
-      },
-      {
-        "rank": 3,
-        "name": "서다온",
-        "id": 10000216,
-        "type": "character"
-      },
-      {
-        "rank": 4,
         "name": "도예린",
         "id": 10000222,
         "type": "character"
       },
       {
-        "rank": 5,
-        "name": "랭커들이 집착하는 편돌이가 되었다",
-        "id": 10000251,
+        "rank": 3,
+        "name": "김소이",
+        "id": 10000223,
         "type": "character"
       },
       {
-        "rank": 6,
-        "name": "윤보리",
-        "id": 10000206,
+        "rank": 4,
+        "name": "안심하세요, 평범한 산적입니다.",
+        "id": 10000255,
         "type": "character"
       }
     ]
@@ -1149,6 +1137,11 @@ window.TOPTOON_DATA = {
     {
       "d": "2026-12-26",
       "chars": 10000251,
+      "note": "랭킹 페이지 최대 캐릭터 ID 기준 (하한값)"
+    },
+    {
+      "d": "2026-12-27",
+      "chars": 10000255,
       "note": "랭킹 페이지 최대 캐릭터 ID 기준 (하한값)"
     }
   ],
