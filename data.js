@@ -1,10 +1,10 @@
 /* 탑툰챗 트래커 데이터 — collect.py 자동 생성.
- * 마지막 갱신 2026-12-28 01:49
+ * 마지막 갱신 2026-12-29 04:04
  * 과거 주간·월별 값은 손으로 넣은 그대로 보존됩니다.
  */
 window.TOPTOON_DATA = {
   "meta": {
-    "collectedAt": "2026-12-28 01:49",
+    "collectedAt": "2026-12-29 04:04",
     "source": "탑툰챗 랭킹 (지역별 상위 50 활동지수 합) — 캡처본에서 수기 이관",
     "nextRun": "매일 07:00",
     "generatedBy": "collect.py v2"
@@ -221,27 +221,36 @@ window.TOPTOON_DATA = {
   ],
   "daily": [
     {
-      "d": "2026-12-28",
+      "d": "2026-12-29",
       "region": "북미·글로벌",
-      "rooms": 28,
+      "rooms": 12,
       "views": 925,
       "spread": 53,
       "top5": 0.3,
       "legacy": 127
     },
     {
-      "d": "2026-12-28",
+      "d": "2026-12-29",
+      "region": "일본",
+      "rooms": 1200,
+      "views": null,
+      "spread": null,
+      "top5": null,
+      "legacy": null
+    },
+    {
+      "d": "2026-12-29",
       "region": "중화권",
-      "rooms": 57,
+      "rooms": 64,
       "views": 14017,
       "spread": 64,
       "top5": 0.44,
       "legacy": 465
     },
     {
-      "d": "2026-12-28",
+      "d": "2026-12-29",
       "region": "한국",
-      "rooms": 5,
+      "rooms": 1,
       "views": null,
       "spread": null,
       "top5": null,
@@ -553,14 +562,14 @@ window.TOPTOON_DATA = {
     }
   ],
   "rankSnapshot": {
-    "d": "2026-12-28",
+    "d": "2026-12-29",
     "region": "한국",
-    "maxCharId": 10000223,
+    "maxCharId": 10000222,
     "items": [
       {
         "rank": 1,
-        "name": "김소이",
-        "id": 10000223,
+        "name": "도예린",
+        "id": 10000222,
         "type": "character"
       },
       {
@@ -571,12 +580,6 @@ window.TOPTOON_DATA = {
       },
       {
         "rank": 3,
-        "name": "서다온",
-        "id": 10000216,
-        "type": "character"
-      },
-      {
-        "rank": 4,
         "name": "오예지",
         "id": 10000219,
         "type": "character"
@@ -1147,6 +1150,11 @@ window.TOPTOON_DATA = {
     {
       "d": "2026-12-28",
       "chars": 10000223,
+      "note": "랭킹 페이지 최대 캐릭터 ID 기준 (하한값)"
+    },
+    {
+      "d": "2026-12-29",
+      "chars": 10000222,
       "note": "랭킹 페이지 최대 캐릭터 ID 기준 (하한값)"
     }
   ],
